@@ -1,0 +1,23 @@
+Microsoft Corporation
+Q2 FY2026 Earnings Call
+Prepared Remarks
+
+Operator:
+Good afternoon, and welcome to Microsoft’s fiscal year 2026 second-quarter earnings conference call. All participants will be in listen-only mode.
+
+Satya Nadella, CEO:
+Thank you. This was another strong quarter for Microsoft. Organizations across every industry are adopting our AI platform to transform productivity and accelerate innovation. Azure AI consumption grew significantly as customers deployed new copilots and automated workflows at scale.
+
+Amy Hood, CFO:
+Revenue for the quarter was $65.9 billion, up 12% year-over-year. Intelligent Cloud grew 18%, driven by Azure AI services. Operating income increased 14% to $29.4 billion. We continue to prioritize disciplined investment in cloud infrastructure while maintaining strong capital returns.
+
+Q&A Session
+
+Analyst:
+Can you talk about the demand environment for AI infrastructure?
+
+Satya Nadella:
+We continue to see broad-based demand across enterprises and developers. Customers are building new applications that rely on large-scale inference, and we are expanding our data center footprint to meet that demand.
+
+Operator:
+This concludes today’s call. Thank you for joining us.

@@ -1,0 +1,47 @@
+financial_rag_assistant/
+│
+├── app/
+│   └── streamlit_app.py
+│
+├── data/
+│   ├── raw/
+│   ├── processed/
+│   └── index/
+│
+├── src/
+│   ├── ingestion/
+│   │   ├── loaders.py
+│   │   ├── cleaners.py
+│   │   └── chunker.py
+│   │
+│   ├── retrieval/
+│   │   ├── embedder.py
+│   │   ├── vector_store.py
+│   │   └── retriever.py
+│   │
+│   ├── tools/
+│   │   ├── fundamental_tool.py
+│   │   └── technical_tool.py
+│   │
+│   ├── core/
+│   │   ├── pipeline.py
+│   │   └── prompts.py
+│   │
+│   └── utils/
+│       └── helpers.py
+│
+├── scripts/
+│   ├── ingest_documents.py
+│   ├── build_index.py
+│   └── demo_query.py
+│
+├── tests/
+├── fund_analysis.py
+├── tech_analysis.py
+├── requirements.txt
+└── README.md
+
+Run ingestion + indexing: python scripts/ingest_documents.py
+Run a query: python scripts/demo_query.py --question "What drove Intelligent Cloud growth?" --ticker MSFT
+Run UI: streamlit run app/streamlit_app.py
+Run evaluation/comparison: python scripts/evaluate_pipeline.py

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "msft_q_growth",
+    "ticker": "MSFT",
+    "question": "What drove Intelligent Cloud growth in the latest quarter?",
+    "expected_keywords": ["Intelligent Cloud", "Azure", "18%"]
+  },
+  {
+    "id": "msft_profitability",
+    "ticker": "MSFT",
+    "question": "How did operating income change in the quarter?",
+    "expected_keywords": ["Operating income", "29.4", "14%"]
+  },
+  {
+    "id": "msft_capital_returns",
+    "ticker": "MSFT",
+    "question": "What does the filing say about buybacks and dividends?",
+    "expected_keywords": ["repurchased", "dividends", "5.1"]
+  },
+  {
+    "id": "msft_ai_demand",
+    "ticker": "MSFT",
+    "question": "How did management describe AI infrastructure demand?",
+    "expected_keywords": ["demand", "AI", "data center"]
+  }
+]

@@ -1,0 +1,20 @@
+Phase 1
+- clean your two finance scripts into reusable functions
+- make them return JSON-friendly outputs
+
+Phase 2
+- ingest one company’s documents
+chunk and embed them
+build vector retrieval
+
+Phase 3
+create QA pipeline with citations
+
+Phase 4
+integrate tool-calling to add your technical/fundamental analysis outputs
+
+Phase 5
+build simple UI
+
+Phase 6
+add evaluation and comparison mode

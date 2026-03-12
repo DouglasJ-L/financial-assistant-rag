@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Data & index files (large/generated — rebuild locally)
+data/index/embeddings.npy
+data/index/chunks.json
+data/index/meta.json
+data/processed/
+
+# Raw source documents (optional: remove these lines if you want them tracked)
+# data/raw/
+
+# Environment variables / secrets
+.env
+.env.*
+*.key
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Logs
+*.log
+logs/

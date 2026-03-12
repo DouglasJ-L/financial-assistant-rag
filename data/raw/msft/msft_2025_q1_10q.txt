@@ -1,0 +1,24 @@
+Microsoft Corporation
+Form 10-Q
+For the Quarterly Period Ended September 30, 2025
+
+Forward-Looking Statements
+This report contains forward-looking statements that involve risks and uncertainties. Actual results may differ materially from those projected.
+
+Management’s Discussion and Analysis of Financial Condition and Results of Operations
+
+Revenue for the quarter was $62.4 billion, an increase of 11% compared to the same period last year. Growth was primarily driven by continued expansion in cloud services, including Azure, which grew 23% year-over-year.
+
+Operating income increased to $27.1 billion, reflecting improved efficiency in AI infrastructure deployment and reduced capital expenditures relative to prior projections.
+
+Productivity and Business Processes revenue grew 9%, supported by strong adoption of Microsoft 365 Copilot and enterprise licensing renewals.
+
+Intelligent Cloud revenue increased 15%, driven by Azure consumption-based services and higher demand for AI-optimized compute.
+
+More Personal Computing revenue declined 2%, reflecting softer Windows OEM demand and lower device sales.
+
+Liquidity and Capital Resources
+Cash, cash equivalents, and short-term investments totaled $134.8 billion as of September 30, 2025. We returned $9.1 billion to shareholders through share repurchases and dividends.
+
+Risk Factors
+There have been no material changes to the risk factors disclosed in our most recent Form 10-K.

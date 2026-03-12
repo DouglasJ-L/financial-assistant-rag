@@ -1,0 +1,23 @@
+Microsoft Corporation
+Form 10-Q
+For the Quarterly Period Ended December 31, 2025
+
+Overview
+Microsoft delivered strong financial performance in the second quarter of fiscal year 2026, with revenue of $65.9 billion, up 12% year-over-year.
+
+Results of Operations
+Intelligent Cloud remained the primary growth driver, with revenue increasing 18% due to higher Azure AI workloads and enterprise cloud migrations.
+
+Productivity and Business Processes revenue increased 10%, supported by continued adoption of AI-enhanced collaboration tools across Microsoft Teams and Dynamics 365.
+
+More Personal Computing revenue increased 3%, driven by Xbox content and services growth, partially offset by lower Surface device shipments.
+
+Gross margin improved to 71%, reflecting efficiencies in data center operations and favorable product mix.
+
+Operating income was $29.4 billion, up 14% from the prior year.
+
+Share Repurchases and Dividends
+During the quarter, we repurchased $6.7 billion of common stock and paid $5.1 billion in dividends.
+
+Legal Proceedings
+We are subject to various legal claims and regulatory reviews. Management does not believe these matters will have a material adverse effect on our financial position.
